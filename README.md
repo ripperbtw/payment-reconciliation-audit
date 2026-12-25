@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/hero.png" width="100%" alt="Project 03 — Payment Reconciliation & Data Quality Audit. Royal-blue cover with 732 orders reconciled, 48 exceptions requiring review and $33,724.55 estimated exposure.">
+  <img src="assets/hero.png" width="100%" alt="Project 01 — Payment Reconciliation Audit. Royal-blue cover with 732 orders reconciled, 48 exceptions requiring review and $33,724.55 estimated exposure.">
 </p>
 
-# Payment Reconciliation & Data Quality Audit
+# Payment Reconciliation Audit
 
 **SQL · Python · SQLite · synthetic data**
 
@@ -89,4 +89,4 @@ generated locally and ignored by Git.
   an absolute portfolio measure, not net profit.
 - **Code and documentation:** MIT, see [LICENSE](LICENSE).
 
-Related standalone projects: [CRM Sales Dashboard](https://github.com/ripperbtw/excel-crm-sales-dashboard) · [CRM Sales Reporting](https://github.com/ripperbtw/crm-sales-reporting-powerbi)
+Related standalone projects: [Automated CRM Reporting](https://github.com/ripperbtw/crm-sales-reporting-powerbi) · [Sales & KPI Dashboard](https://github.com/ripperbtw/excel-crm-sales-dashboard)
